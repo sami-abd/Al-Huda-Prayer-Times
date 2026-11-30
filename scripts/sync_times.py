@@ -71,11 +71,11 @@ FIELD_ALIASES = {
 REQUIRED_DAYS_BEFORE = 1
 REQUIRED_DAYS_AFTER = 7
 
-# Al-Huda's Fajr iqamah: 10 minutes after the athan, never earlier than 7:10 AM.
+# Al-Huda's Fajr iqamah: 5 minutes after the athan, never earlier than 7:10 AM.
 # The 7:10 minimum is skipped on days when 7:10 is less than 30 minutes before
-# sunrise (spring and summer); those days use athan + 10.
-# Days at athan + 10 show "+10 min"; days held at 7:10 show "7:10 AM".
-FAJR_IQAMAH_DELAY_MINUTES = 10
+# sunrise (spring and summer); those days use athan + 5.
+# Days at athan + 5 show "+5 min"; days held at 7:10 show "7:10 AM".
+FAJR_IQAMAH_DELAY_MINUTES = 5
 FAJR_IQAMAH_EARLIEST = "7:10 AM"
 FAJR_IQAMAH_SUNRISE_BUFFER_MINUTES = 30
 
